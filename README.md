@@ -1,6 +1,6 @@
 # Aussie-spins
 
-Australian online mock casino starter app.
+Australian online mock casino app
 
 ## Getting started
 
