@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aussie Spins</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <section class="hero">
+        <p class="eyebrow">Mock casino starter</p>
+        <h1>Aussie Spins</h1>
+        <p class="description">
+          A lightweight starter app for a playful Australian-themed slot machine experience.
+        </p>
+      </section>
+
+      <section class="machine" aria-labelledby="slot-title">
+        <div class="machine-header">
+          <h2 id="slot-title">Bush Jackpot</h2>
+          <p id="balance" class="balance" aria-live="polite">Balance: $100</p>
+        </div>
+
+        <div class="reels" aria-label="Slot reels">
+          <div class="reel" id="reel-1" aria-live="polite">🦘</div>
+          <div class="reel" id="reel-2" aria-live="polite">🪃</div>
+          <div class="reel" id="reel-3" aria-live="polite">🌟</div>
+        </div>
+
+        <button id="spin-button" type="button">Spin for $10</button>
+        <p id="message" class="message" aria-live="polite">
+          Match all three reels to win $50.
+        </p>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
